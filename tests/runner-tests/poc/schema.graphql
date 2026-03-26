@@ -1,0 +1,17 @@
+# PoC Schema -- Add entities here to demonstrate the bug.
+#
+# Common patterns for security PoCs:
+#   - Mutable entities (default): use @entity
+#   - Immutable entities: use @entity(immutable: true)
+#   - Timeseries: use @entity(timeseries: true) with id: Int8! and timestamp: Timestamp!
+#   - Aggregations: use @aggregation(intervals: ["hour"], source: "TimeseriesType")
+#
+# For POI divergence bugs, the entity data written by the mapping is what
+# gets hashed into the Proof of Indexing. If two indexers produce different
+# entity state for the same block, that's a valid finding.
+
+type Proof @entity {
+  id: ID!
+  value: String!
+  blockNumber: BigInt!
+}
