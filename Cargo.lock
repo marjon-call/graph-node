@@ -1951,12 +1951,6 @@ dependencies = [
 
 [[package]]
 name = "bs58"
-version = "0.4.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "771fe0050b883fcc3ea2359b1a96bcfbc090b7116eae7c3c512c7a083fdf23d3"
-
-[[package]]
-name = "bs58"
 version = "0.5.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "bf88ba1141d185c399bee5288d850d63b8369520c1eafc32a0430b5b6c287bf4"
@@ -3780,7 +3774,7 @@ dependencies = [
  "atomic_refcell",
  "base64 0.21.7",
  "bigdecimal 0.1.2",
- "bs58 0.5.1",
+ "bs58",
  "bytes",
  "chrono",
  "cid",
@@ -4020,7 +4014,7 @@ version = "0.42.1"
 dependencies = [
  "anyhow",
  "async-trait",
- "bs58 0.4.0",
+ "bs58",
  "graph",
  "graph-runtime-derive",
  "hex",
