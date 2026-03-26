@@ -3762,7 +3762,7 @@ dependencies = [
  "tokio-util",
  "url",
  "walkdir",
- "wasmparser 0.118.2",
+ "wasmparser 0.244.0",
 ]
 
 [[package]]
@@ -3852,7 +3852,7 @@ dependencies = [
  "tonic-prost",
  "tonic-prost-build",
  "url",
- "wasmparser 0.118.2",
+ "wasmparser 0.244.0",
  "wiremock",
 ]
 
@@ -4773,7 +4773,7 @@ checksum = "4b0f83760fb341a774ed326568e19f5a863af4a952def8c39f9ab92fd95b88e5"
 dependencies = [
  "arbitrary",
  "equivalent",
- "hashbrown 0.16.1",
+ "hashbrown 0.15.2",
  "serde",
  "serde_core",
 ]
@@ -8916,16 +8916,6 @@ dependencies = [
 
 [[package]]
 name = "wasmparser"
-version = "0.118.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "77f1154f1ab868e2a01d9834a805faca7bf8b50d041b4ca714d005d0dab1c50c"
-dependencies = [
- "indexmap 2.11.4",
- "semver 1.0.27",
-]
-
-[[package]]
-name = "wasmparser"
 version = "0.239.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8c9d90bb93e764f6beabf1d02028c70a2156a6583e63ac4218dd07ef733368b0"
@@ -8944,8 +8934,10 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "47b807c72e1bac69382b3a6fb3dbe8ea4c0ed87ff5629b8685ae6b9a611028fe"
 dependencies = [
  "bitflags 2.9.0",
+ "hashbrown 0.15.2",
  "indexmap 2.11.4",
  "semver 1.0.27",
+ "serde",
 ]
 
 [[package]]
